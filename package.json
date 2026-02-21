@@ -1,0 +1,21 @@
+{
+  "name": "node.js-lab04",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kanushka02/Node.js-Lab04.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Kanushka02/Node.js-Lab04/issues"
+  },
+  "homepage": "https://github.com/Kanushka02/Node.js-Lab04#readme"
+}
